@@ -1,0 +1,4365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"65308c43-10a2-44b6-910e-01cf53431c35",karate_version:"1.4.1",karate_meta:null});
+  }
+});
+</script>
+
+    <title>features.mission_Stage1.mission_Stage1</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">10</div>
+      <div id="nav-fail" class="bg-danger">1</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2026-01-28 06:15:30 p. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:5]"><span>[1:5]</span> <span>Consultar el servicio de personajes sin parametro en &quot;Page&quot;</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2:11]"><span>[2:11]</span> <span>Validar que el listado contiene las claves del contrato base</span></a>
+          </div>
+          <div class="nav-item failed">
+            <a href="#[3:22]"><span>[3:22]</span> <span>Validar que las claves coincidan con el tipo de dato esperado</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[4:34]"><span>[4:34]</span> <span>Validar que el id #1 es el de Homer Simpsons</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[5:40]"><span>[5:40]</span> <span>Validar que el id #2 es el de Marge</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[6:46]"><span>[6:46]</span> <span>Validar que el id #3 es el de Bart</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[7:52]"><span>[7:52]</span> <span>Validar que el id #4 es el de Lisa</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[8:58]"><span>[8:58]</span> <span>Validar que el id #5 es el de Maggie</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[9:64]"><span>[9:64]</span> <span>Validar que el status del id #20 sea &quot;Deceased&quot;</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[10:70]"><span>[10:70]</span> <span>Validar formato de fecha de nacimiento sea &quot;yyyy-mm-dd&quot;</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[11:76]"><span>[11:76]</span> <span>Validar que el id #10000 es invalido</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">features/mission_Stage1/mission_Stage1.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Automatización de los servicios de la mision Stage 1</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:5]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:5]</span>
+                <span class="scenario-name">Consultar el servicio de personajes sin parametro en &quot;Page&quot;</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1032</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:5]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:5]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">90</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref passed">6</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref passed">7</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">820</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.7">18:15:28.378 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:28.770 response time in milliseconds: 382
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Wed, 24 Dec 2025 01:44:21 GMT
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Apigw-Requestid: WEfJ9iAjiYcEJzQ=
+1 &lt; access-control-allow-origin: *
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-xss-protection: 0
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 78bfed3a70ffd0c502e40ead80ffeb98.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: PiQcQJJ0hIIlLAeJxRGjg0iAn1HOeRVl3VfmTo4GXbbJJTD9M4i0bA==
+1 &lt; Age: 3101466
+{&quot;count&quot;:1182,&quot;next&quot;:&quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,&quot;prev&quot;:null,&quot;pages&quot;:60,&quot;results&quot;:[{&quot;id&quot;:1,&quot;age&quot;:39,&quot;birthdate&quot;:&quot;1956-05-12&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Homer Simpson&quot;,&quot;occupation&quot;:&quot;Safety Inspector&quot;,&quot;portrait_path&quot;:&quot;/character/1.webp&quot;,&quot;phrases&quot;:[&quot;Doh!&quot;,&quot;Why you little...!&quot;,&quot;Woo-hoo!&quot;,&quot;Mmm... (food)... *drooling*&quot;,&quot;Stupid Flanders!&quot;,&quot;Shut up Flanders!&quot;,&quot;AAAAGHH!&quot;,&quot;Lisa, knock off that racket!&quot;,&quot;Uh oh, the boss.&quot;,&quot;Lets all go out for frosty chocolate milkshakes!&quot;,&quot;Whatever, Ill be at Moes.&quot;,&quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,&quot;Better them than me.&quot;,&quot;Better them than me... Oh wait, that was me.&quot;,&quot;Marge, my face hurts again!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:2,&quot;age&quot;:39,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Marge Simpson&quot;,&quot;occupation&quot;:&quot;Unemployed&quot;,&quot;portrait_path&quot;:&quot;/character/2.webp&quot;,&quot;phrases&quot;:[&quot;Hrmmm...&quot;,&quot;Now its Marges time to shine!&quot;,&quot;Oh!&quot;,&quot;Oh, Homie!&quot;,&quot;Its true. Women arent very good drivers.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:3,&quot;age&quot;:10,&quot;birthdate&quot;:&quot;1980-02-23&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Bart Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/3.webp&quot;,&quot;phrases&quot;:[&quot;¡Ay Caramba!&quot;,&quot;Eat my shorts!&quot;,&quot;I didnt do it!&quot;,&quot;Dont have a cow, man.&quot;,&quot;I’m Bart Simpson, who the hell are you?&quot;,&quot;Aah! Sideshow Bob!&quot;,&quot;Nobody better lay a finger on my Butterfinger!&quot;,&quot;I didnt think it was physically possible, but this both sucks and blows.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:4,&quot;age&quot;:8,&quot;birthdate&quot;:&quot;1982-05-09&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Lisa Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,&quot;portrait_path&quot;:&quot;/character/4.webp&quot;,&quot;phrases&quot;:[&quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,&quot;Bart!&quot;,&quot;If anyone wants me, Ill be in my room.&quot;,&quot;Quit it, Bart!&quot;,&quot;BAAAAART!!&quot;,&quot;Mommy.&quot;,&quot;David Hasselhoff.&quot;,&quot;Homer.&quot;,&quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,&quot;Shut up, Meg.&quot;,&quot;The truth must be told.&quot;,&quot;I hope these are recyclable.&quot;,&quot;Yeah, Bart!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:5,&quot;age&quot;:1,&quot;birthdate&quot;:&quot;1990-11-07&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maggie Simpson&quot;,&quot;occupation&quot;:&quot;Unknown&quot;,&quot;portrait_path&quot;:&quot;/character/5.webp&quot;,&quot;phrases&quot;:[&quot;*suck-suck*&quot;,&quot;Good night.&quot;,&quot;Daddy.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:6,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Abe Simpson II&quot;,&quot;occupation&quot;:&quot;Retired&quot;,&quot;portrait_path&quot;:&quot;/character/6.webp&quot;,&quot;phrases&quot;:[&quot;Ahh!&quot;,&quot;Im Santa? Oh, now Ill never die!&quot;,&quot;Hi, David, Im Grampa!&quot;,&quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:7,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Patty Bouvier&quot;,&quot;occupation&quot;:&quot;Springfield DMV Employee&quot;,&quot;portrait_path&quot;:&quot;/character/7.webp&quot;,&quot;phrases&quot;:[&quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,&quot;Hell no! I like girls!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:8,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Selma Bouvier&quot;,&quot;occupation&quot;:&quot;Employee of Department of Motor Vehicles&quot;,&quot;portrait_path&quot;:&quot;/character/8.webp&quot;,&quot;phrases&quot;:[&quot;Hows my blubber in-law?&quot;,&quot;Drivers License is on me!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:9,&quot;age&quot;:60,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Ned Flanders&quot;,&quot;occupation&quot;:&quot;The Leftorium (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/9.webp&quot;,&quot;phrases&quot;:[&quot;Howdily-doodily, neighborino!&quot;,&quot;Hi-diddly-ho!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:10,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maude Flanders&quot;,&quot;occupation&quot;:&quot;Housewife (former)&quot;,&quot;portrait_path&quot;:&quot;/character/10.webp&quot;,&quot;phrases&quot;:[&quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,&quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,&quot;I know. They make you uncomfortable.&quot;,&quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,&quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;],&quot;status&quot;:&quot;Deceased&quot;},{&quot;id&quot;:11,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Rod Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/11.webp&quot;,&quot;phrases&quot;:[&quot;Yay!!&quot;,&quot;What does gay mean??&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:12,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Todd Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/12.webp&quot;,&quot;phrases&quot;:[&quot;I said I dont want any damn vegetables!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:13,&quot;age&quot;:1381,&quot;birthdate&quot;:&quot;1886-09-15&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Charles Montgomery Burns&quot;,&quot;occupation&quot;:&quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,&quot;portrait_path&quot;:&quot;/character/13.webp&quot;,&quot;phrases&quot;:[&quot;Excellent!&quot;,&quot;Release the hounds!&quot;,&quot;Smithers!&quot;,&quot;Smithers, who is this ?&quot;,&quot;Simpson, eh?&quot;,&quot;Youre fired!&quot;,&quot;Oh, Fiddlesticks!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:14,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Waylon Smithers, Jr.&quot;,&quot;occupation&quot;:&quot;Assistant to Mr. Burns&quot;,&quot;portrait_path&quot;:&quot;/character/14.webp&quot;,&quot;phrases&quot;:[&quot;Yes, sir?&quot;,&quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,&quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,&quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:15,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Krusty the Clown&quot;,&quot;occupation&quot;:&quot;Television personality&quot;,&quot;portrait_path&quot;:&quot;/character/15.webp&quot;,&quot;phrases&quot;:[&quot;Hey hey, kids!&quot;,&quot;Hoohoohoohahaha!&quot;,&quot;Why you little!&quot;,&quot;Im Krusty The Clown! And I Love you!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:16,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Moe Szyslak&quot;,&quot;occupation&quot;:&quot;Bartender and Owner of Moe&#39;s Tavern&quot;,&quot;portrait_path&quot;:&quot;/character/16.webp&quot;,&quot;phrases&quot;:[&quot;How ya doing?&quot;,&quot;Whaaaaaaat?&quot;,&quot;Whats-a-matter, Homer?&quot;,&quot;When I get a hold of you, Ill (insert threat here)&quot;,&quot;Hi ya, Midge.&quot;,&quot;Mike Rotch&quot;,&quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:17,&quot;age&quot;:47,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Apu Nahasapeemapetilon&quot;,&quot;occupation&quot;:&quot;Owner of the Kwik-E-Mart&quot;,&quot;portrait_path&quot;:&quot;/character/17.webp&quot;,&quot;phrases&quot;:[&quot;Thank you! Come again.&quot;,&quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,&quot;Okay, whatever.&quot;,&quot;Alright.&quot;,&quot;I cant believe you dont shut up!&quot;,&quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:18,&quot;age&quot;:57,&quot;birthdate&quot;:&quot;1953-07-08&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Seymour Skinner&quot;,&quot;occupation&quot;:&quot;Principal of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/18.webp&quot;,&quot;phrases&quot;:[],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:19,&quot;age&quot;:null,&quot;birthdate&quot;:&quot;1945-03-31&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Gary Chalmers&quot;,&quot;occupation&quot;:&quot;Superintendent of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/19.webp&quot;,&quot;phrases&quot;:[&quot;SKINNERRRRRR!&quot;,&quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:20,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Edna Krabappel&quot;,&quot;occupation&quot;:&quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/20.webp&quot;,&quot;phrases&quot;:[&quot;Ha!&quot;,&quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,&quot;Do what I mean, not what I say.&quot;,&quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,&quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;],&quot;status&quot;:&quot;Deceased&quot;}]}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref passed">8</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref passed">9</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response</span>
+      </div>
+    </div>
+    <div class="time-cell passed">115</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.9">18:15:28.940 [print] {
+  &quot;count&quot;: 1182,
+  &quot;next&quot;: &quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,
+  &quot;prev&quot;: null,
+  &quot;pages&quot;: 60,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: &quot;1956-05-12&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Homer Simpson&quot;,
+      &quot;occupation&quot;: &quot;Safety Inspector&quot;,
+      &quot;portrait_path&quot;: &quot;/character/1.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Doh!&quot;,
+        &quot;Why you little...!&quot;,
+        &quot;Woo-hoo!&quot;,
+        &quot;Mmm... (food)... *drooling*&quot;,
+        &quot;Stupid Flanders!&quot;,
+        &quot;Shut up Flanders!&quot;,
+        &quot;AAAAGHH!&quot;,
+        &quot;Lisa, knock off that racket!&quot;,
+        &quot;Uh oh, the boss.&quot;,
+        &quot;Lets all go out for frosty chocolate milkshakes!&quot;,
+        &quot;Whatever, Ill be at Moes.&quot;,
+        &quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,
+        &quot;Better them than me.&quot;,
+        &quot;Better them than me... Oh wait, that was me.&quot;,
+        &quot;Marge, my face hurts again!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Marge Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unemployed&quot;,
+      &quot;portrait_path&quot;: &quot;/character/2.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hrmmm...&quot;,
+        &quot;Now its Marges time to shine!&quot;,
+        &quot;Oh!&quot;,
+        &quot;Oh, Homie!&quot;,
+        &quot;Its true. Women arent very good drivers.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;age&quot;: 10,
+      &quot;birthdate&quot;: &quot;1980-02-23&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Bart Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/3.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;¡Ay Caramba!&quot;,
+        &quot;Eat my shorts!&quot;,
+        &quot;I didnt do it!&quot;,
+        &quot;Dont have a cow, man.&quot;,
+        &quot;I\u2019m Bart Simpson, who the hell are you?&quot;,
+        &quot;Aah! Sideshow Bob!&quot;,
+        &quot;Nobody better lay a finger on my Butterfinger!&quot;,
+        &quot;I didnt think it was physically possible, but this both sucks and blows.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;age&quot;: 8,
+      &quot;birthdate&quot;: &quot;1982-05-09&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Lisa Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,
+      &quot;portrait_path&quot;: &quot;/character/4.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,
+        &quot;Bart!&quot;,
+        &quot;If anyone wants me, Ill be in my room.&quot;,
+        &quot;Quit it, Bart!&quot;,
+        &quot;BAAAAART!!&quot;,
+        &quot;Mommy.&quot;,
+        &quot;David Hasselhoff.&quot;,
+        &quot;Homer.&quot;,
+        &quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,
+        &quot;Shut up, Meg.&quot;,
+        &quot;The truth must be told.&quot;,
+        &quot;I hope these are recyclable.&quot;,
+        &quot;Yeah, Bart!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;age&quot;: 1,
+      &quot;birthdate&quot;: &quot;1990-11-07&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maggie Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unknown&quot;,
+      &quot;portrait_path&quot;: &quot;/character/5.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;*suck-suck*&quot;,
+        &quot;Good night.&quot;,
+        &quot;Daddy.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Abe Simpson II&quot;,
+      &quot;occupation&quot;: &quot;Retired&quot;,
+      &quot;portrait_path&quot;: &quot;/character/6.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ahh!&quot;,
+        &quot;Im Santa? Oh, now Ill never die!&quot;,
+        &quot;Hi, David, Im Grampa!&quot;,
+        &quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Patty Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Springfield DMV Employee&quot;,
+      &quot;portrait_path&quot;: &quot;/character/7.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,
+        &quot;Hell no! I like girls!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Selma Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Employee of Department of Motor Vehicles&quot;,
+      &quot;portrait_path&quot;: &quot;/character/8.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hows my blubber in-law?&quot;,
+        &quot;Drivers License is on me!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;age&quot;: 60,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Ned Flanders&quot;,
+      &quot;occupation&quot;: &quot;The Leftorium (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/9.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Howdily-doodily, neighborino!&quot;,
+        &quot;Hi-diddly-ho!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maude Flanders&quot;,
+      &quot;occupation&quot;: &quot;Housewife (former)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/10.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,
+        &quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,
+        &quot;I know. They make you uncomfortable.&quot;,
+        &quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,
+        &quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    },
+    {
+      &quot;id&quot;: 11,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Rod Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/11.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yay!!&quot;,
+        &quot;What does gay mean??&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 12,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Todd Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/12.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I said I dont want any damn vegetables!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 13,
+      &quot;age&quot;: 1381,
+      &quot;birthdate&quot;: &quot;1886-09-15&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Charles Montgomery Burns&quot;,
+      &quot;occupation&quot;: &quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,
+      &quot;portrait_path&quot;: &quot;/character/13.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Excellent!&quot;,
+        &quot;Release the hounds!&quot;,
+        &quot;Smithers!&quot;,
+        &quot;Smithers, who is this ?&quot;,
+        &quot;Simpson, eh?&quot;,
+        &quot;Youre fired!&quot;,
+        &quot;Oh, Fiddlesticks!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 14,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Waylon Smithers, Jr.&quot;,
+      &quot;occupation&quot;: &quot;Assistant to Mr. Burns&quot;,
+      &quot;portrait_path&quot;: &quot;/character/14.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yes, sir?&quot;,
+        &quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,
+        &quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,
+        &quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Krusty the Clown&quot;,
+      &quot;occupation&quot;: &quot;Television personality&quot;,
+      &quot;portrait_path&quot;: &quot;/character/15.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hey hey, kids!&quot;,
+        &quot;Hoohoohoohahaha!&quot;,
+        &quot;Why you little!&quot;,
+        &quot;Im Krusty The Clown! And I Love you!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 16,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Moe Szyslak&quot;,
+      &quot;occupation&quot;: &quot;Bartender and Owner of Moe&#39;s Tavern&quot;,
+      &quot;portrait_path&quot;: &quot;/character/16.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;How ya doing?&quot;,
+        &quot;Whaaaaaaat?&quot;,
+        &quot;Whats-a-matter, Homer?&quot;,
+        &quot;When I get a hold of you, Ill (insert threat here)&quot;,
+        &quot;Hi ya, Midge.&quot;,
+        &quot;Mike Rotch&quot;,
+        &quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 17,
+      &quot;age&quot;: 47,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Apu Nahasapeemapetilon&quot;,
+      &quot;occupation&quot;: &quot;Owner of the Kwik-E-Mart&quot;,
+      &quot;portrait_path&quot;: &quot;/character/17.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Thank you! Come again.&quot;,
+        &quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,
+        &quot;Okay, whatever.&quot;,
+        &quot;Alright.&quot;,
+        &quot;I cant believe you dont shut up!&quot;,
+        &quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 18,
+      &quot;age&quot;: 57,
+      &quot;birthdate&quot;: &quot;1953-07-08&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Seymour Skinner&quot;,
+      &quot;occupation&quot;: &quot;Principal of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/18.webp&quot;,
+      &quot;phrases&quot;: [
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 19,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: &quot;1945-03-31&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Gary Chalmers&quot;,
+      &quot;occupation&quot;: &quot;Superintendent of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/19.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;SKINNERRRRRR!&quot;,
+        &quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 20,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Edna Krabappel&quot;,
+      &quot;occupation&quot;: &quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/20.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ha!&quot;,
+        &quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,
+        &quot;Do what I mean, not what I say.&quot;,
+        &quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,
+        &quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    }
+  ]
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:11]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:11]</span>
+                <span class="scenario-name">Validar que el listado contiene las claves del contrato base</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>90</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:11]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:11]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">71</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.13">18:15:28.974 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.039 response time in milliseconds: 62
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Wed, 24 Dec 2025 01:44:21 GMT
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Apigw-Requestid: WEfJ9iAjiYcEJzQ=
+1 &lt; access-control-allow-origin: *
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-xss-protection: 0
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 084a70b42bf9a6c23d2eda4afa332062.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: ztSpxCK3ctY5qVscNVRRJIqZuEMosveEABxLW4tbIFZ0Xkm-qE8mdA==
+1 &lt; Age: 3101466
+{&quot;count&quot;:1182,&quot;next&quot;:&quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,&quot;prev&quot;:null,&quot;pages&quot;:60,&quot;results&quot;:[{&quot;id&quot;:1,&quot;age&quot;:39,&quot;birthdate&quot;:&quot;1956-05-12&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Homer Simpson&quot;,&quot;occupation&quot;:&quot;Safety Inspector&quot;,&quot;portrait_path&quot;:&quot;/character/1.webp&quot;,&quot;phrases&quot;:[&quot;Doh!&quot;,&quot;Why you little...!&quot;,&quot;Woo-hoo!&quot;,&quot;Mmm... (food)... *drooling*&quot;,&quot;Stupid Flanders!&quot;,&quot;Shut up Flanders!&quot;,&quot;AAAAGHH!&quot;,&quot;Lisa, knock off that racket!&quot;,&quot;Uh oh, the boss.&quot;,&quot;Lets all go out for frosty chocolate milkshakes!&quot;,&quot;Whatever, Ill be at Moes.&quot;,&quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,&quot;Better them than me.&quot;,&quot;Better them than me... Oh wait, that was me.&quot;,&quot;Marge, my face hurts again!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:2,&quot;age&quot;:39,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Marge Simpson&quot;,&quot;occupation&quot;:&quot;Unemployed&quot;,&quot;portrait_path&quot;:&quot;/character/2.webp&quot;,&quot;phrases&quot;:[&quot;Hrmmm...&quot;,&quot;Now its Marges time to shine!&quot;,&quot;Oh!&quot;,&quot;Oh, Homie!&quot;,&quot;Its true. Women arent very good drivers.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:3,&quot;age&quot;:10,&quot;birthdate&quot;:&quot;1980-02-23&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Bart Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/3.webp&quot;,&quot;phrases&quot;:[&quot;¡Ay Caramba!&quot;,&quot;Eat my shorts!&quot;,&quot;I didnt do it!&quot;,&quot;Dont have a cow, man.&quot;,&quot;I’m Bart Simpson, who the hell are you?&quot;,&quot;Aah! Sideshow Bob!&quot;,&quot;Nobody better lay a finger on my Butterfinger!&quot;,&quot;I didnt think it was physically possible, but this both sucks and blows.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:4,&quot;age&quot;:8,&quot;birthdate&quot;:&quot;1982-05-09&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Lisa Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,&quot;portrait_path&quot;:&quot;/character/4.webp&quot;,&quot;phrases&quot;:[&quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,&quot;Bart!&quot;,&quot;If anyone wants me, Ill be in my room.&quot;,&quot;Quit it, Bart!&quot;,&quot;BAAAAART!!&quot;,&quot;Mommy.&quot;,&quot;David Hasselhoff.&quot;,&quot;Homer.&quot;,&quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,&quot;Shut up, Meg.&quot;,&quot;The truth must be told.&quot;,&quot;I hope these are recyclable.&quot;,&quot;Yeah, Bart!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:5,&quot;age&quot;:1,&quot;birthdate&quot;:&quot;1990-11-07&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maggie Simpson&quot;,&quot;occupation&quot;:&quot;Unknown&quot;,&quot;portrait_path&quot;:&quot;/character/5.webp&quot;,&quot;phrases&quot;:[&quot;*suck-suck*&quot;,&quot;Good night.&quot;,&quot;Daddy.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:6,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Abe Simpson II&quot;,&quot;occupation&quot;:&quot;Retired&quot;,&quot;portrait_path&quot;:&quot;/character/6.webp&quot;,&quot;phrases&quot;:[&quot;Ahh!&quot;,&quot;Im Santa? Oh, now Ill never die!&quot;,&quot;Hi, David, Im Grampa!&quot;,&quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:7,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Patty Bouvier&quot;,&quot;occupation&quot;:&quot;Springfield DMV Employee&quot;,&quot;portrait_path&quot;:&quot;/character/7.webp&quot;,&quot;phrases&quot;:[&quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,&quot;Hell no! I like girls!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:8,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Selma Bouvier&quot;,&quot;occupation&quot;:&quot;Employee of Department of Motor Vehicles&quot;,&quot;portrait_path&quot;:&quot;/character/8.webp&quot;,&quot;phrases&quot;:[&quot;Hows my blubber in-law?&quot;,&quot;Drivers License is on me!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:9,&quot;age&quot;:60,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Ned Flanders&quot;,&quot;occupation&quot;:&quot;The Leftorium (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/9.webp&quot;,&quot;phrases&quot;:[&quot;Howdily-doodily, neighborino!&quot;,&quot;Hi-diddly-ho!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:10,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maude Flanders&quot;,&quot;occupation&quot;:&quot;Housewife (former)&quot;,&quot;portrait_path&quot;:&quot;/character/10.webp&quot;,&quot;phrases&quot;:[&quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,&quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,&quot;I know. They make you uncomfortable.&quot;,&quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,&quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;],&quot;status&quot;:&quot;Deceased&quot;},{&quot;id&quot;:11,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Rod Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/11.webp&quot;,&quot;phrases&quot;:[&quot;Yay!!&quot;,&quot;What does gay mean??&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:12,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Todd Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/12.webp&quot;,&quot;phrases&quot;:[&quot;I said I dont want any damn vegetables!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:13,&quot;age&quot;:1381,&quot;birthdate&quot;:&quot;1886-09-15&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Charles Montgomery Burns&quot;,&quot;occupation&quot;:&quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,&quot;portrait_path&quot;:&quot;/character/13.webp&quot;,&quot;phrases&quot;:[&quot;Excellent!&quot;,&quot;Release the hounds!&quot;,&quot;Smithers!&quot;,&quot;Smithers, who is this ?&quot;,&quot;Simpson, eh?&quot;,&quot;Youre fired!&quot;,&quot;Oh, Fiddlesticks!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:14,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Waylon Smithers, Jr.&quot;,&quot;occupation&quot;:&quot;Assistant to Mr. Burns&quot;,&quot;portrait_path&quot;:&quot;/character/14.webp&quot;,&quot;phrases&quot;:[&quot;Yes, sir?&quot;,&quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,&quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,&quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:15,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Krusty the Clown&quot;,&quot;occupation&quot;:&quot;Television personality&quot;,&quot;portrait_path&quot;:&quot;/character/15.webp&quot;,&quot;phrases&quot;:[&quot;Hey hey, kids!&quot;,&quot;Hoohoohoohahaha!&quot;,&quot;Why you little!&quot;,&quot;Im Krusty The Clown! And I Love you!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:16,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Moe Szyslak&quot;,&quot;occupation&quot;:&quot;Bartender and Owner of Moe&#39;s Tavern&quot;,&quot;portrait_path&quot;:&quot;/character/16.webp&quot;,&quot;phrases&quot;:[&quot;How ya doing?&quot;,&quot;Whaaaaaaat?&quot;,&quot;Whats-a-matter, Homer?&quot;,&quot;When I get a hold of you, Ill (insert threat here)&quot;,&quot;Hi ya, Midge.&quot;,&quot;Mike Rotch&quot;,&quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:17,&quot;age&quot;:47,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Apu Nahasapeemapetilon&quot;,&quot;occupation&quot;:&quot;Owner of the Kwik-E-Mart&quot;,&quot;portrait_path&quot;:&quot;/character/17.webp&quot;,&quot;phrases&quot;:[&quot;Thank you! Come again.&quot;,&quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,&quot;Okay, whatever.&quot;,&quot;Alright.&quot;,&quot;I cant believe you dont shut up!&quot;,&quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:18,&quot;age&quot;:57,&quot;birthdate&quot;:&quot;1953-07-08&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Seymour Skinner&quot;,&quot;occupation&quot;:&quot;Principal of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/18.webp&quot;,&quot;phrases&quot;:[],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:19,&quot;age&quot;:null,&quot;birthdate&quot;:&quot;1945-03-31&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Gary Chalmers&quot;,&quot;occupation&quot;:&quot;Superintendent of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/19.webp&quot;,&quot;phrases&quot;:[&quot;SKINNERRRRRR!&quot;,&quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:20,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Edna Krabappel&quot;,&quot;occupation&quot;:&quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/20.webp&quot;,&quot;phrases&quot;:[&quot;Ha!&quot;,&quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,&quot;Do what I mean, not what I say.&quot;,&quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,&quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;],&quot;status&quot;:&quot;Deceased&quot;}]}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.15">18:15:29.046 [print] {
+  &quot;count&quot;: 1182,
+  &quot;next&quot;: &quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,
+  &quot;prev&quot;: null,
+  &quot;pages&quot;: 60,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: &quot;1956-05-12&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Homer Simpson&quot;,
+      &quot;occupation&quot;: &quot;Safety Inspector&quot;,
+      &quot;portrait_path&quot;: &quot;/character/1.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Doh!&quot;,
+        &quot;Why you little...!&quot;,
+        &quot;Woo-hoo!&quot;,
+        &quot;Mmm... (food)... *drooling*&quot;,
+        &quot;Stupid Flanders!&quot;,
+        &quot;Shut up Flanders!&quot;,
+        &quot;AAAAGHH!&quot;,
+        &quot;Lisa, knock off that racket!&quot;,
+        &quot;Uh oh, the boss.&quot;,
+        &quot;Lets all go out for frosty chocolate milkshakes!&quot;,
+        &quot;Whatever, Ill be at Moes.&quot;,
+        &quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,
+        &quot;Better them than me.&quot;,
+        &quot;Better them than me... Oh wait, that was me.&quot;,
+        &quot;Marge, my face hurts again!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Marge Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unemployed&quot;,
+      &quot;portrait_path&quot;: &quot;/character/2.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hrmmm...&quot;,
+        &quot;Now its Marges time to shine!&quot;,
+        &quot;Oh!&quot;,
+        &quot;Oh, Homie!&quot;,
+        &quot;Its true. Women arent very good drivers.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;age&quot;: 10,
+      &quot;birthdate&quot;: &quot;1980-02-23&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Bart Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/3.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;¡Ay Caramba!&quot;,
+        &quot;Eat my shorts!&quot;,
+        &quot;I didnt do it!&quot;,
+        &quot;Dont have a cow, man.&quot;,
+        &quot;I\u2019m Bart Simpson, who the hell are you?&quot;,
+        &quot;Aah! Sideshow Bob!&quot;,
+        &quot;Nobody better lay a finger on my Butterfinger!&quot;,
+        &quot;I didnt think it was physically possible, but this both sucks and blows.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;age&quot;: 8,
+      &quot;birthdate&quot;: &quot;1982-05-09&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Lisa Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,
+      &quot;portrait_path&quot;: &quot;/character/4.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,
+        &quot;Bart!&quot;,
+        &quot;If anyone wants me, Ill be in my room.&quot;,
+        &quot;Quit it, Bart!&quot;,
+        &quot;BAAAAART!!&quot;,
+        &quot;Mommy.&quot;,
+        &quot;David Hasselhoff.&quot;,
+        &quot;Homer.&quot;,
+        &quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,
+        &quot;Shut up, Meg.&quot;,
+        &quot;The truth must be told.&quot;,
+        &quot;I hope these are recyclable.&quot;,
+        &quot;Yeah, Bart!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;age&quot;: 1,
+      &quot;birthdate&quot;: &quot;1990-11-07&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maggie Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unknown&quot;,
+      &quot;portrait_path&quot;: &quot;/character/5.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;*suck-suck*&quot;,
+        &quot;Good night.&quot;,
+        &quot;Daddy.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Abe Simpson II&quot;,
+      &quot;occupation&quot;: &quot;Retired&quot;,
+      &quot;portrait_path&quot;: &quot;/character/6.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ahh!&quot;,
+        &quot;Im Santa? Oh, now Ill never die!&quot;,
+        &quot;Hi, David, Im Grampa!&quot;,
+        &quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Patty Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Springfield DMV Employee&quot;,
+      &quot;portrait_path&quot;: &quot;/character/7.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,
+        &quot;Hell no! I like girls!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Selma Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Employee of Department of Motor Vehicles&quot;,
+      &quot;portrait_path&quot;: &quot;/character/8.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hows my blubber in-law?&quot;,
+        &quot;Drivers License is on me!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;age&quot;: 60,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Ned Flanders&quot;,
+      &quot;occupation&quot;: &quot;The Leftorium (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/9.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Howdily-doodily, neighborino!&quot;,
+        &quot;Hi-diddly-ho!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maude Flanders&quot;,
+      &quot;occupation&quot;: &quot;Housewife (former)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/10.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,
+        &quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,
+        &quot;I know. They make you uncomfortable.&quot;,
+        &quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,
+        &quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    },
+    {
+      &quot;id&quot;: 11,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Rod Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/11.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yay!!&quot;,
+        &quot;What does gay mean??&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 12,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Todd Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/12.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I said I dont want any damn vegetables!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 13,
+      &quot;age&quot;: 1381,
+      &quot;birthdate&quot;: &quot;1886-09-15&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Charles Montgomery Burns&quot;,
+      &quot;occupation&quot;: &quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,
+      &quot;portrait_path&quot;: &quot;/character/13.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Excellent!&quot;,
+        &quot;Release the hounds!&quot;,
+        &quot;Smithers!&quot;,
+        &quot;Smithers, who is this ?&quot;,
+        &quot;Simpson, eh?&quot;,
+        &quot;Youre fired!&quot;,
+        &quot;Oh, Fiddlesticks!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 14,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Waylon Smithers, Jr.&quot;,
+      &quot;occupation&quot;: &quot;Assistant to Mr. Burns&quot;,
+      &quot;portrait_path&quot;: &quot;/character/14.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yes, sir?&quot;,
+        &quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,
+        &quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,
+        &quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Krusty the Clown&quot;,
+      &quot;occupation&quot;: &quot;Television personality&quot;,
+      &quot;portrait_path&quot;: &quot;/character/15.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hey hey, kids!&quot;,
+        &quot;Hoohoohoohahaha!&quot;,
+        &quot;Why you little!&quot;,
+        &quot;Im Krusty The Clown! And I Love you!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 16,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Moe Szyslak&quot;,
+      &quot;occupation&quot;: &quot;Bartender and Owner of Moe&#39;s Tavern&quot;,
+      &quot;portrait_path&quot;: &quot;/character/16.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;How ya doing?&quot;,
+        &quot;Whaaaaaaat?&quot;,
+        &quot;Whats-a-matter, Homer?&quot;,
+        &quot;When I get a hold of you, Ill (insert threat here)&quot;,
+        &quot;Hi ya, Midge.&quot;,
+        &quot;Mike Rotch&quot;,
+        &quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 17,
+      &quot;age&quot;: 47,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Apu Nahasapeemapetilon&quot;,
+      &quot;occupation&quot;: &quot;Owner of the Kwik-E-Mart&quot;,
+      &quot;portrait_path&quot;: &quot;/character/17.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Thank you! Come again.&quot;,
+        &quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,
+        &quot;Okay, whatever.&quot;,
+        &quot;Alright.&quot;,
+        &quot;I cant believe you dont shut up!&quot;,
+        &quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 18,
+      &quot;age&quot;: 57,
+      &quot;birthdate&quot;: &quot;1953-07-08&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Seymour Skinner&quot;,
+      &quot;occupation&quot;: &quot;Principal of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/18.webp&quot;,
+      &quot;phrases&quot;: [
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 19,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: &quot;1945-03-31&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Gary Chalmers&quot;,
+      &quot;occupation&quot;: &quot;Superintendent of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/19.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;SKINNERRRRRR!&quot;,
+        &quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 20,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Edna Krabappel&quot;,
+      &quot;occupation&quot;: &quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/20.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ha!&quot;,
+        &quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,
+        &quot;Do what I mean, not what I say.&quot;,
+        &quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,
+        &quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    }
+  ]
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.16">
+      <div class="step-ref passed">16</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.count</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.16">18:15:29.052 [print] 1182 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.17">
+      <div class="step-ref passed">17</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.next</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.17">18:15:29.053 [print] https://thesimpsonsapi.com/api/characters?page=2 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.18">
+      <div class="step-ref passed">18</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.prev</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.18">18:15:29.055 [print] null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.19">
+      <div class="step-ref passed">19</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.pages</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.19">18:15:29.056 [print] 60 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.20">
+      <div class="step-ref passed">20</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.results</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.20">18:15:29.059 [print] [
+  {
+    &quot;id&quot;: 1,
+    &quot;age&quot;: 39,
+    &quot;birthdate&quot;: &quot;1956-05-12&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Homer Simpson&quot;,
+    &quot;occupation&quot;: &quot;Safety Inspector&quot;,
+    &quot;portrait_path&quot;: &quot;/character/1.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Doh!&quot;,
+      &quot;Why you little...!&quot;,
+      &quot;Woo-hoo!&quot;,
+      &quot;Mmm... (food)... *drooling*&quot;,
+      &quot;Stupid Flanders!&quot;,
+      &quot;Shut up Flanders!&quot;,
+      &quot;AAAAGHH!&quot;,
+      &quot;Lisa, knock off that racket!&quot;,
+      &quot;Uh oh, the boss.&quot;,
+      &quot;Lets all go out for frosty chocolate milkshakes!&quot;,
+      &quot;Whatever, Ill be at Moes.&quot;,
+      &quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,
+      &quot;Better them than me.&quot;,
+      &quot;Better them than me... Oh wait, that was me.&quot;,
+      &quot;Marge, my face hurts again!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 2,
+    &quot;age&quot;: 39,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Marge Simpson&quot;,
+    &quot;occupation&quot;: &quot;Unemployed&quot;,
+    &quot;portrait_path&quot;: &quot;/character/2.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hrmmm...&quot;,
+      &quot;Now its Marges time to shine!&quot;,
+      &quot;Oh!&quot;,
+      &quot;Oh, Homie!&quot;,
+      &quot;Its true. Women arent very good drivers.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 3,
+    &quot;age&quot;: 10,
+    &quot;birthdate&quot;: &quot;1980-02-23&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Bart Simpson&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/3.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;¡Ay Caramba!&quot;,
+      &quot;Eat my shorts!&quot;,
+      &quot;I didnt do it!&quot;,
+      &quot;Dont have a cow, man.&quot;,
+      &quot;I\u2019m Bart Simpson, who the hell are you?&quot;,
+      &quot;Aah! Sideshow Bob!&quot;,
+      &quot;Nobody better lay a finger on my Butterfinger!&quot;,
+      &quot;I didnt think it was physically possible, but this both sucks and blows.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 4,
+    &quot;age&quot;: 8,
+    &quot;birthdate&quot;: &quot;1982-05-09&quot;,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Lisa Simpson&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,
+    &quot;portrait_path&quot;: &quot;/character/4.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,
+      &quot;Bart!&quot;,
+      &quot;If anyone wants me, Ill be in my room.&quot;,
+      &quot;Quit it, Bart!&quot;,
+      &quot;BAAAAART!!&quot;,
+      &quot;Mommy.&quot;,
+      &quot;David Hasselhoff.&quot;,
+      &quot;Homer.&quot;,
+      &quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,
+      &quot;Shut up, Meg.&quot;,
+      &quot;The truth must be told.&quot;,
+      &quot;I hope these are recyclable.&quot;,
+      &quot;Yeah, Bart!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 5,
+    &quot;age&quot;: 1,
+    &quot;birthdate&quot;: &quot;1990-11-07&quot;,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Maggie Simpson&quot;,
+    &quot;occupation&quot;: &quot;Unknown&quot;,
+    &quot;portrait_path&quot;: &quot;/character/5.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;*suck-suck*&quot;,
+      &quot;Good night.&quot;,
+      &quot;Daddy.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 6,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Abe Simpson II&quot;,
+    &quot;occupation&quot;: &quot;Retired&quot;,
+    &quot;portrait_path&quot;: &quot;/character/6.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Ahh!&quot;,
+      &quot;Im Santa? Oh, now Ill never die!&quot;,
+      &quot;Hi, David, Im Grampa!&quot;,
+      &quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 7,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Patty Bouvier&quot;,
+    &quot;occupation&quot;: &quot;Springfield DMV Employee&quot;,
+    &quot;portrait_path&quot;: &quot;/character/7.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,
+      &quot;Hell no! I like girls!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 8,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Selma Bouvier&quot;,
+    &quot;occupation&quot;: &quot;Employee of Department of Motor Vehicles&quot;,
+    &quot;portrait_path&quot;: &quot;/character/8.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hows my blubber in-law?&quot;,
+      &quot;Drivers License is on me!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 9,
+    &quot;age&quot;: 60,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Ned Flanders&quot;,
+    &quot;occupation&quot;: &quot;The Leftorium (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/9.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Howdily-doodily, neighborino!&quot;,
+      &quot;Hi-diddly-ho!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 10,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Maude Flanders&quot;,
+    &quot;occupation&quot;: &quot;Housewife (former)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/10.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,
+      &quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,
+      &quot;I know. They make you uncomfortable.&quot;,
+      &quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,
+      &quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;
+    ],
+    &quot;status&quot;: &quot;Deceased&quot;
+  },
+  {
+    &quot;id&quot;: 11,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Rod Flanders&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/11.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Yay!!&quot;,
+      &quot;What does gay mean??&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 12,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Todd Flanders&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/12.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;I said I dont want any damn vegetables!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 13,
+    &quot;age&quot;: 1381,
+    &quot;birthdate&quot;: &quot;1886-09-15&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Charles Montgomery Burns&quot;,
+    &quot;occupation&quot;: &quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,
+    &quot;portrait_path&quot;: &quot;/character/13.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Excellent!&quot;,
+      &quot;Release the hounds!&quot;,
+      &quot;Smithers!&quot;,
+      &quot;Smithers, who is this ?&quot;,
+      &quot;Simpson, eh?&quot;,
+      &quot;Youre fired!&quot;,
+      &quot;Oh, Fiddlesticks!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 14,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Waylon Smithers, Jr.&quot;,
+    &quot;occupation&quot;: &quot;Assistant to Mr. Burns&quot;,
+    &quot;portrait_path&quot;: &quot;/character/14.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Yes, sir?&quot;,
+      &quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,
+      &quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,
+      &quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 15,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Krusty the Clown&quot;,
+    &quot;occupation&quot;: &quot;Television personality&quot;,
+    &quot;portrait_path&quot;: &quot;/character/15.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hey hey, kids!&quot;,
+      &quot;Hoohoohoohahaha!&quot;,
+      &quot;Why you little!&quot;,
+      &quot;Im Krusty The Clown! And I Love you!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 16,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Moe Szyslak&quot;,
+    &quot;occupation&quot;: &quot;Bartender and Owner of Moe&#39;s Tavern&quot;,
+    &quot;portrait_path&quot;: &quot;/character/16.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;How ya doing?&quot;,
+      &quot;Whaaaaaaat?&quot;,
+      &quot;Whats-a-matter, Homer?&quot;,
+      &quot;When I get a hold of you, Ill (insert threat here)&quot;,
+      &quot;Hi ya, Midge.&quot;,
+      &quot;Mike Rotch&quot;,
+      &quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 17,
+    &quot;age&quot;: 47,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Apu Nahasapeemapetilon&quot;,
+    &quot;occupation&quot;: &quot;Owner of the Kwik-E-Mart&quot;,
+    &quot;portrait_path&quot;: &quot;/character/17.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Thank you! Come again.&quot;,
+      &quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,
+      &quot;Okay, whatever.&quot;,
+      &quot;Alright.&quot;,
+      &quot;I cant believe you dont shut up!&quot;,
+      &quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 18,
+    &quot;age&quot;: 57,
+    &quot;birthdate&quot;: &quot;1953-07-08&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Seymour Skinner&quot;,
+    &quot;occupation&quot;: &quot;Principal of Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/18.webp&quot;,
+    &quot;phrases&quot;: [
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 19,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: &quot;1945-03-31&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Gary Chalmers&quot;,
+    &quot;occupation&quot;: &quot;Superintendent of Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/19.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;SKINNERRRRRR!&quot;,
+      &quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 20,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Edna Krabappel&quot;,
+    &quot;occupation&quot;: &quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/20.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Ha!&quot;,
+      &quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,
+      &quot;Do what I mean, not what I say.&quot;,
+      &quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,
+      &quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;
+    ],
+    &quot;status&quot;: &quot;Deceased&quot;
+  }
+]
+ 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[3:22]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[3:22]</span>
+                <span class="scenario-name">Validar que las claves coincidan con el tipo de dato esperado</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>141</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[3:22]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[3:22]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.23">
+      <div class="step-ref passed">23</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.24">
+      <div class="step-ref passed">24</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">82</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.24">18:15:29.078 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.155 response time in milliseconds: 62
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Wed, 24 Dec 2025 01:44:21 GMT
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Apigw-Requestid: WEfJ9iAjiYcEJzQ=
+1 &lt; access-control-allow-origin: *
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-xss-protection: 0
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 2bc7430ff23a5b570af35aced3cc3f5a.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: TxhYYgDHZNxOrZtbl6Y2oV8-Oi1pHAuUl2eDxpARsLzFP2dLtEYYHQ==
+1 &lt; Age: 3101466
+{&quot;count&quot;:1182,&quot;next&quot;:&quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,&quot;prev&quot;:null,&quot;pages&quot;:60,&quot;results&quot;:[{&quot;id&quot;:1,&quot;age&quot;:39,&quot;birthdate&quot;:&quot;1956-05-12&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Homer Simpson&quot;,&quot;occupation&quot;:&quot;Safety Inspector&quot;,&quot;portrait_path&quot;:&quot;/character/1.webp&quot;,&quot;phrases&quot;:[&quot;Doh!&quot;,&quot;Why you little...!&quot;,&quot;Woo-hoo!&quot;,&quot;Mmm... (food)... *drooling*&quot;,&quot;Stupid Flanders!&quot;,&quot;Shut up Flanders!&quot;,&quot;AAAAGHH!&quot;,&quot;Lisa, knock off that racket!&quot;,&quot;Uh oh, the boss.&quot;,&quot;Lets all go out for frosty chocolate milkshakes!&quot;,&quot;Whatever, Ill be at Moes.&quot;,&quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,&quot;Better them than me.&quot;,&quot;Better them than me... Oh wait, that was me.&quot;,&quot;Marge, my face hurts again!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:2,&quot;age&quot;:39,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Marge Simpson&quot;,&quot;occupation&quot;:&quot;Unemployed&quot;,&quot;portrait_path&quot;:&quot;/character/2.webp&quot;,&quot;phrases&quot;:[&quot;Hrmmm...&quot;,&quot;Now its Marges time to shine!&quot;,&quot;Oh!&quot;,&quot;Oh, Homie!&quot;,&quot;Its true. Women arent very good drivers.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:3,&quot;age&quot;:10,&quot;birthdate&quot;:&quot;1980-02-23&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Bart Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/3.webp&quot;,&quot;phrases&quot;:[&quot;¡Ay Caramba!&quot;,&quot;Eat my shorts!&quot;,&quot;I didnt do it!&quot;,&quot;Dont have a cow, man.&quot;,&quot;I’m Bart Simpson, who the hell are you?&quot;,&quot;Aah! Sideshow Bob!&quot;,&quot;Nobody better lay a finger on my Butterfinger!&quot;,&quot;I didnt think it was physically possible, but this both sucks and blows.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:4,&quot;age&quot;:8,&quot;birthdate&quot;:&quot;1982-05-09&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Lisa Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,&quot;portrait_path&quot;:&quot;/character/4.webp&quot;,&quot;phrases&quot;:[&quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,&quot;Bart!&quot;,&quot;If anyone wants me, Ill be in my room.&quot;,&quot;Quit it, Bart!&quot;,&quot;BAAAAART!!&quot;,&quot;Mommy.&quot;,&quot;David Hasselhoff.&quot;,&quot;Homer.&quot;,&quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,&quot;Shut up, Meg.&quot;,&quot;The truth must be told.&quot;,&quot;I hope these are recyclable.&quot;,&quot;Yeah, Bart!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:5,&quot;age&quot;:1,&quot;birthdate&quot;:&quot;1990-11-07&quot;,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maggie Simpson&quot;,&quot;occupation&quot;:&quot;Unknown&quot;,&quot;portrait_path&quot;:&quot;/character/5.webp&quot;,&quot;phrases&quot;:[&quot;*suck-suck*&quot;,&quot;Good night.&quot;,&quot;Daddy.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:6,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Abe Simpson II&quot;,&quot;occupation&quot;:&quot;Retired&quot;,&quot;portrait_path&quot;:&quot;/character/6.webp&quot;,&quot;phrases&quot;:[&quot;Ahh!&quot;,&quot;Im Santa? Oh, now Ill never die!&quot;,&quot;Hi, David, Im Grampa!&quot;,&quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:7,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Patty Bouvier&quot;,&quot;occupation&quot;:&quot;Springfield DMV Employee&quot;,&quot;portrait_path&quot;:&quot;/character/7.webp&quot;,&quot;phrases&quot;:[&quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,&quot;Hell no! I like girls!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:8,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Selma Bouvier&quot;,&quot;occupation&quot;:&quot;Employee of Department of Motor Vehicles&quot;,&quot;portrait_path&quot;:&quot;/character/8.webp&quot;,&quot;phrases&quot;:[&quot;Hows my blubber in-law?&quot;,&quot;Drivers License is on me!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:9,&quot;age&quot;:60,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Ned Flanders&quot;,&quot;occupation&quot;:&quot;The Leftorium (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/9.webp&quot;,&quot;phrases&quot;:[&quot;Howdily-doodily, neighborino!&quot;,&quot;Hi-diddly-ho!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:10,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maude Flanders&quot;,&quot;occupation&quot;:&quot;Housewife (former)&quot;,&quot;portrait_path&quot;:&quot;/character/10.webp&quot;,&quot;phrases&quot;:[&quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,&quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,&quot;I know. They make you uncomfortable.&quot;,&quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,&quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;],&quot;status&quot;:&quot;Deceased&quot;},{&quot;id&quot;:11,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Rod Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/11.webp&quot;,&quot;phrases&quot;:[&quot;Yay!!&quot;,&quot;What does gay mean??&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:12,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Todd Flanders&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/12.webp&quot;,&quot;phrases&quot;:[&quot;I said I dont want any damn vegetables!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:13,&quot;age&quot;:1381,&quot;birthdate&quot;:&quot;1886-09-15&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Charles Montgomery Burns&quot;,&quot;occupation&quot;:&quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,&quot;portrait_path&quot;:&quot;/character/13.webp&quot;,&quot;phrases&quot;:[&quot;Excellent!&quot;,&quot;Release the hounds!&quot;,&quot;Smithers!&quot;,&quot;Smithers, who is this ?&quot;,&quot;Simpson, eh?&quot;,&quot;Youre fired!&quot;,&quot;Oh, Fiddlesticks!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:14,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Waylon Smithers, Jr.&quot;,&quot;occupation&quot;:&quot;Assistant to Mr. Burns&quot;,&quot;portrait_path&quot;:&quot;/character/14.webp&quot;,&quot;phrases&quot;:[&quot;Yes, sir?&quot;,&quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,&quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,&quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:15,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Krusty the Clown&quot;,&quot;occupation&quot;:&quot;Television personality&quot;,&quot;portrait_path&quot;:&quot;/character/15.webp&quot;,&quot;phrases&quot;:[&quot;Hey hey, kids!&quot;,&quot;Hoohoohoohahaha!&quot;,&quot;Why you little!&quot;,&quot;Im Krusty The Clown! And I Love you!&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:16,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Moe Szyslak&quot;,&quot;occupation&quot;:&quot;Bartender and Owner of Moe&#39;s Tavern&quot;,&quot;portrait_path&quot;:&quot;/character/16.webp&quot;,&quot;phrases&quot;:[&quot;How ya doing?&quot;,&quot;Whaaaaaaat?&quot;,&quot;Whats-a-matter, Homer?&quot;,&quot;When I get a hold of you, Ill (insert threat here)&quot;,&quot;Hi ya, Midge.&quot;,&quot;Mike Rotch&quot;,&quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:17,&quot;age&quot;:47,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Apu Nahasapeemapetilon&quot;,&quot;occupation&quot;:&quot;Owner of the Kwik-E-Mart&quot;,&quot;portrait_path&quot;:&quot;/character/17.webp&quot;,&quot;phrases&quot;:[&quot;Thank you! Come again.&quot;,&quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,&quot;Okay, whatever.&quot;,&quot;Alright.&quot;,&quot;I cant believe you dont shut up!&quot;,&quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:18,&quot;age&quot;:57,&quot;birthdate&quot;:&quot;1953-07-08&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Seymour Skinner&quot;,&quot;occupation&quot;:&quot;Principal of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/18.webp&quot;,&quot;phrases&quot;:[],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:19,&quot;age&quot;:null,&quot;birthdate&quot;:&quot;1945-03-31&quot;,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Gary Chalmers&quot;,&quot;occupation&quot;:&quot;Superintendent of Springfield Elementary School&quot;,&quot;portrait_path&quot;:&quot;/character/19.webp&quot;,&quot;phrases&quot;:[&quot;SKINNERRRRRR!&quot;,&quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;],&quot;status&quot;:&quot;Alive&quot;},{&quot;id&quot;:20,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Edna Krabappel&quot;,&quot;occupation&quot;:&quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,&quot;portrait_path&quot;:&quot;/character/20.webp&quot;,&quot;phrases&quot;:[&quot;Ha!&quot;,&quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,&quot;Do what I mean, not what I say.&quot;,&quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,&quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;],&quot;status&quot;:&quot;Deceased&quot;}]}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.25">
+      <div class="step-ref passed">25</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.26">
+      <div class="step-ref passed">26</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.26">18:15:29.160 [print] {
+  &quot;count&quot;: 1182,
+  &quot;next&quot;: &quot;https://thesimpsonsapi.com/api/characters?page=2&quot;,
+  &quot;prev&quot;: null,
+  &quot;pages&quot;: 60,
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: &quot;1956-05-12&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Homer Simpson&quot;,
+      &quot;occupation&quot;: &quot;Safety Inspector&quot;,
+      &quot;portrait_path&quot;: &quot;/character/1.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Doh!&quot;,
+        &quot;Why you little...!&quot;,
+        &quot;Woo-hoo!&quot;,
+        &quot;Mmm... (food)... *drooling*&quot;,
+        &quot;Stupid Flanders!&quot;,
+        &quot;Shut up Flanders!&quot;,
+        &quot;AAAAGHH!&quot;,
+        &quot;Lisa, knock off that racket!&quot;,
+        &quot;Uh oh, the boss.&quot;,
+        &quot;Lets all go out for frosty chocolate milkshakes!&quot;,
+        &quot;Whatever, Ill be at Moes.&quot;,
+        &quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,
+        &quot;Better them than me.&quot;,
+        &quot;Better them than me... Oh wait, that was me.&quot;,
+        &quot;Marge, my face hurts again!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;age&quot;: 39,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Marge Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unemployed&quot;,
+      &quot;portrait_path&quot;: &quot;/character/2.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hrmmm...&quot;,
+        &quot;Now its Marges time to shine!&quot;,
+        &quot;Oh!&quot;,
+        &quot;Oh, Homie!&quot;,
+        &quot;Its true. Women arent very good drivers.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;age&quot;: 10,
+      &quot;birthdate&quot;: &quot;1980-02-23&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Bart Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/3.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;¡Ay Caramba!&quot;,
+        &quot;Eat my shorts!&quot;,
+        &quot;I didnt do it!&quot;,
+        &quot;Dont have a cow, man.&quot;,
+        &quot;I\u2019m Bart Simpson, who the hell are you?&quot;,
+        &quot;Aah! Sideshow Bob!&quot;,
+        &quot;Nobody better lay a finger on my Butterfinger!&quot;,
+        &quot;I didnt think it was physically possible, but this both sucks and blows.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;age&quot;: 8,
+      &quot;birthdate&quot;: &quot;1982-05-09&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Lisa Simpson&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,
+      &quot;portrait_path&quot;: &quot;/character/4.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,
+        &quot;Bart!&quot;,
+        &quot;If anyone wants me, Ill be in my room.&quot;,
+        &quot;Quit it, Bart!&quot;,
+        &quot;BAAAAART!!&quot;,
+        &quot;Mommy.&quot;,
+        &quot;David Hasselhoff.&quot;,
+        &quot;Homer.&quot;,
+        &quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,
+        &quot;Shut up, Meg.&quot;,
+        &quot;The truth must be told.&quot;,
+        &quot;I hope these are recyclable.&quot;,
+        &quot;Yeah, Bart!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;age&quot;: 1,
+      &quot;birthdate&quot;: &quot;1990-11-07&quot;,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maggie Simpson&quot;,
+      &quot;occupation&quot;: &quot;Unknown&quot;,
+      &quot;portrait_path&quot;: &quot;/character/5.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;*suck-suck*&quot;,
+        &quot;Good night.&quot;,
+        &quot;Daddy.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Abe Simpson II&quot;,
+      &quot;occupation&quot;: &quot;Retired&quot;,
+      &quot;portrait_path&quot;: &quot;/character/6.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ahh!&quot;,
+        &quot;Im Santa? Oh, now Ill never die!&quot;,
+        &quot;Hi, David, Im Grampa!&quot;,
+        &quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Patty Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Springfield DMV Employee&quot;,
+      &quot;portrait_path&quot;: &quot;/character/7.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,
+        &quot;Hell no! I like girls!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Selma Bouvier&quot;,
+      &quot;occupation&quot;: &quot;Employee of Department of Motor Vehicles&quot;,
+      &quot;portrait_path&quot;: &quot;/character/8.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hows my blubber in-law?&quot;,
+        &quot;Drivers License is on me!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;age&quot;: 60,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Ned Flanders&quot;,
+      &quot;occupation&quot;: &quot;The Leftorium (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/9.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Howdily-doodily, neighborino!&quot;,
+        &quot;Hi-diddly-ho!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Maude Flanders&quot;,
+      &quot;occupation&quot;: &quot;Housewife (former)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/10.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,
+        &quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,
+        &quot;I know. They make you uncomfortable.&quot;,
+        &quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,
+        &quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    },
+    {
+      &quot;id&quot;: 11,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Rod Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/11.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yay!!&quot;,
+        &quot;What does gay mean??&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 12,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Todd Flanders&quot;,
+      &quot;occupation&quot;: &quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/12.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;I said I dont want any damn vegetables!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 13,
+      &quot;age&quot;: 1381,
+      &quot;birthdate&quot;: &quot;1886-09-15&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Charles Montgomery Burns&quot;,
+      &quot;occupation&quot;: &quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,
+      &quot;portrait_path&quot;: &quot;/character/13.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Excellent!&quot;,
+        &quot;Release the hounds!&quot;,
+        &quot;Smithers!&quot;,
+        &quot;Smithers, who is this ?&quot;,
+        &quot;Simpson, eh?&quot;,
+        &quot;Youre fired!&quot;,
+        &quot;Oh, Fiddlesticks!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 14,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Waylon Smithers, Jr.&quot;,
+      &quot;occupation&quot;: &quot;Assistant to Mr. Burns&quot;,
+      &quot;portrait_path&quot;: &quot;/character/14.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Yes, sir?&quot;,
+        &quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,
+        &quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,
+        &quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 15,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Krusty the Clown&quot;,
+      &quot;occupation&quot;: &quot;Television personality&quot;,
+      &quot;portrait_path&quot;: &quot;/character/15.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Hey hey, kids!&quot;,
+        &quot;Hoohoohoohahaha!&quot;,
+        &quot;Why you little!&quot;,
+        &quot;Im Krusty The Clown! And I Love you!&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 16,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Moe Szyslak&quot;,
+      &quot;occupation&quot;: &quot;Bartender and Owner of Moe&#39;s Tavern&quot;,
+      &quot;portrait_path&quot;: &quot;/character/16.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;How ya doing?&quot;,
+        &quot;Whaaaaaaat?&quot;,
+        &quot;Whats-a-matter, Homer?&quot;,
+        &quot;When I get a hold of you, Ill (insert threat here)&quot;,
+        &quot;Hi ya, Midge.&quot;,
+        &quot;Mike Rotch&quot;,
+        &quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 17,
+      &quot;age&quot;: 47,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Apu Nahasapeemapetilon&quot;,
+      &quot;occupation&quot;: &quot;Owner of the Kwik-E-Mart&quot;,
+      &quot;portrait_path&quot;: &quot;/character/17.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Thank you! Come again.&quot;,
+        &quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,
+        &quot;Okay, whatever.&quot;,
+        &quot;Alright.&quot;,
+        &quot;I cant believe you dont shut up!&quot;,
+        &quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 18,
+      &quot;age&quot;: 57,
+      &quot;birthdate&quot;: &quot;1953-07-08&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Seymour Skinner&quot;,
+      &quot;occupation&quot;: &quot;Principal of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/18.webp&quot;,
+      &quot;phrases&quot;: [
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 19,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: &quot;1945-03-31&quot;,
+      &quot;gender&quot;: &quot;Male&quot;,
+      &quot;name&quot;: &quot;Gary Chalmers&quot;,
+      &quot;occupation&quot;: &quot;Superintendent of Springfield Elementary School&quot;,
+      &quot;portrait_path&quot;: &quot;/character/19.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;SKINNERRRRRR!&quot;,
+        &quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;
+      ],
+      &quot;status&quot;: &quot;Alive&quot;
+    },
+    {
+      &quot;id&quot;: 20,
+      &quot;age&quot;: null,
+      &quot;birthdate&quot;: null,
+      &quot;gender&quot;: &quot;Female&quot;,
+      &quot;name&quot;: &quot;Edna Krabappel&quot;,
+      &quot;occupation&quot;: &quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,
+      &quot;portrait_path&quot;: &quot;/character/20.webp&quot;,
+      &quot;phrases&quot;: [
+        &quot;Ha!&quot;,
+        &quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,
+        &quot;Do what I mean, not what I say.&quot;,
+        &quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,
+        &quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;
+      ],
+      &quot;status&quot;: &quot;Deceased&quot;
+    }
+  ]
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref passed">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.count</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.27">18:15:29.161 [print] 1182 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.28">
+      <div class="step-ref passed">28</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.next</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.28">18:15:29.163 [print] https://thesimpsonsapi.com/api/characters?page=2 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.29">
+      <div class="step-ref passed">29</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.prev</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.29">18:15:29.164 [print] null 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.30">
+      <div class="step-ref passed">30</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.pages</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.30">18:15:29.165 [print] 60 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.31">
+      <div class="step-ref passed">31</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.results</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.31">18:15:29.166 [print] [
+  {
+    &quot;id&quot;: 1,
+    &quot;age&quot;: 39,
+    &quot;birthdate&quot;: &quot;1956-05-12&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Homer Simpson&quot;,
+    &quot;occupation&quot;: &quot;Safety Inspector&quot;,
+    &quot;portrait_path&quot;: &quot;/character/1.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Doh!&quot;,
+      &quot;Why you little...!&quot;,
+      &quot;Woo-hoo!&quot;,
+      &quot;Mmm... (food)... *drooling*&quot;,
+      &quot;Stupid Flanders!&quot;,
+      &quot;Shut up Flanders!&quot;,
+      &quot;AAAAGHH!&quot;,
+      &quot;Lisa, knock off that racket!&quot;,
+      &quot;Uh oh, the boss.&quot;,
+      &quot;Lets all go out for frosty chocolate milkshakes!&quot;,
+      &quot;Whatever, Ill be at Moes.&quot;,
+      &quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,
+      &quot;Better them than me.&quot;,
+      &quot;Better them than me... Oh wait, that was me.&quot;,
+      &quot;Marge, my face hurts again!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 2,
+    &quot;age&quot;: 39,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Marge Simpson&quot;,
+    &quot;occupation&quot;: &quot;Unemployed&quot;,
+    &quot;portrait_path&quot;: &quot;/character/2.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hrmmm...&quot;,
+      &quot;Now its Marges time to shine!&quot;,
+      &quot;Oh!&quot;,
+      &quot;Oh, Homie!&quot;,
+      &quot;Its true. Women arent very good drivers.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 3,
+    &quot;age&quot;: 10,
+    &quot;birthdate&quot;: &quot;1980-02-23&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Bart Simpson&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/3.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;¡Ay Caramba!&quot;,
+      &quot;Eat my shorts!&quot;,
+      &quot;I didnt do it!&quot;,
+      &quot;Dont have a cow, man.&quot;,
+      &quot;I\u2019m Bart Simpson, who the hell are you?&quot;,
+      &quot;Aah! Sideshow Bob!&quot;,
+      &quot;Nobody better lay a finger on my Butterfinger!&quot;,
+      &quot;I didnt think it was physically possible, but this both sucks and blows.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 4,
+    &quot;age&quot;: 8,
+    &quot;birthdate&quot;: &quot;1982-05-09&quot;,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Lisa Simpson&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,
+    &quot;portrait_path&quot;: &quot;/character/4.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,
+      &quot;Bart!&quot;,
+      &quot;If anyone wants me, Ill be in my room.&quot;,
+      &quot;Quit it, Bart!&quot;,
+      &quot;BAAAAART!!&quot;,
+      &quot;Mommy.&quot;,
+      &quot;David Hasselhoff.&quot;,
+      &quot;Homer.&quot;,
+      &quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,
+      &quot;Shut up, Meg.&quot;,
+      &quot;The truth must be told.&quot;,
+      &quot;I hope these are recyclable.&quot;,
+      &quot;Yeah, Bart!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 5,
+    &quot;age&quot;: 1,
+    &quot;birthdate&quot;: &quot;1990-11-07&quot;,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Maggie Simpson&quot;,
+    &quot;occupation&quot;: &quot;Unknown&quot;,
+    &quot;portrait_path&quot;: &quot;/character/5.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;*suck-suck*&quot;,
+      &quot;Good night.&quot;,
+      &quot;Daddy.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 6,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Abe Simpson II&quot;,
+    &quot;occupation&quot;: &quot;Retired&quot;,
+    &quot;portrait_path&quot;: &quot;/character/6.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Ahh!&quot;,
+      &quot;Im Santa? Oh, now Ill never die!&quot;,
+      &quot;Hi, David, Im Grampa!&quot;,
+      &quot;They pay me $800 a week to tell a cat and mouse what to do!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 7,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Patty Bouvier&quot;,
+    &quot;occupation&quot;: &quot;Springfield DMV Employee&quot;,
+    &quot;portrait_path&quot;: &quot;/character/7.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Some days at the DMV, we dont let the line move at all. We call those weekdays.&quot;,
+      &quot;Hell no! I like girls!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 8,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Selma Bouvier&quot;,
+    &quot;occupation&quot;: &quot;Employee of Department of Motor Vehicles&quot;,
+    &quot;portrait_path&quot;: &quot;/character/8.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hows my blubber in-law?&quot;,
+      &quot;Drivers License is on me!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 9,
+    &quot;age&quot;: 60,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Ned Flanders&quot;,
+    &quot;occupation&quot;: &quot;The Leftorium (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/9.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Howdily-doodily, neighborino!&quot;,
+      &quot;Hi-diddly-ho!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 10,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Maude Flanders&quot;,
+    &quot;occupation&quot;: &quot;Housewife (former)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/10.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;I dont judge Homer or Marge. Thats for vengeful God to do.&quot;,
+      &quot;Neddy doesnt believe in insurance. He considers it a form of gambling.&quot;,
+      &quot;I know. They make you uncomfortable.&quot;,
+      &quot;In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6&quot;,
+      &quot;Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N.&quot;
+    ],
+    &quot;status&quot;: &quot;Deceased&quot;
+  },
+  {
+    &quot;id&quot;: 11,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Rod Flanders&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/11.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Yay!!&quot;,
+      &quot;What does gay mean??&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 12,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Todd Flanders&quot;,
+    &quot;occupation&quot;: &quot;Student at Springfield Elementary SchoolStudent at a religious private school (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/12.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;I said I dont want any damn vegetables!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 13,
+    &quot;age&quot;: 1381,
+    &quot;birthdate&quot;: &quot;1886-09-15&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Charles Montgomery Burns&quot;,
+    &quot;occupation&quot;: &quot;Owner &amp; Director of the Springfield Nuclear Power Plant&quot;,
+    &quot;portrait_path&quot;: &quot;/character/13.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Excellent!&quot;,
+      &quot;Release the hounds!&quot;,
+      &quot;Smithers!&quot;,
+      &quot;Smithers, who is this ?&quot;,
+      &quot;Simpson, eh?&quot;,
+      &quot;Youre fired!&quot;,
+      &quot;Oh, Fiddlesticks!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 14,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Waylon Smithers, Jr.&quot;,
+    &quot;occupation&quot;: &quot;Assistant to Mr. Burns&quot;,
+    &quot;portrait_path&quot;: &quot;/character/14.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Yes, sir?&quot;,
+      &quot;Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.&quot;,
+      &quot;Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.&quot;,
+      &quot;All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 15,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Krusty the Clown&quot;,
+    &quot;occupation&quot;: &quot;Television personality&quot;,
+    &quot;portrait_path&quot;: &quot;/character/15.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Hey hey, kids!&quot;,
+      &quot;Hoohoohoohahaha!&quot;,
+      &quot;Why you little!&quot;,
+      &quot;Im Krusty The Clown! And I Love you!&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 16,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Moe Szyslak&quot;,
+    &quot;occupation&quot;: &quot;Bartender and Owner of Moe&#39;s Tavern&quot;,
+    &quot;portrait_path&quot;: &quot;/character/16.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;How ya doing?&quot;,
+      &quot;Whaaaaaaat?&quot;,
+      &quot;Whats-a-matter, Homer?&quot;,
+      &quot;When I get a hold of you, Ill (insert threat here)&quot;,
+      &quot;Hi ya, Midge.&quot;,
+      &quot;Mike Rotch&quot;,
+      &quot;Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 17,
+    &quot;age&quot;: 47,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Apu Nahasapeemapetilon&quot;,
+    &quot;occupation&quot;: &quot;Owner of the Kwik-E-Mart&quot;,
+    &quot;portrait_path&quot;: &quot;/character/17.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Thank you! Come again.&quot;,
+      &quot;That is a great dishonor to my ancestors and my God, but okay.&quot;,
+      &quot;Okay, whatever.&quot;,
+      &quot;Alright.&quot;,
+      &quot;I cant believe you dont shut up!&quot;,
+      &quot;(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had.&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 18,
+    &quot;age&quot;: 57,
+    &quot;birthdate&quot;: &quot;1953-07-08&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Seymour Skinner&quot;,
+    &quot;occupation&quot;: &quot;Principal of Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/18.webp&quot;,
+    &quot;phrases&quot;: [
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 19,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: &quot;1945-03-31&quot;,
+    &quot;gender&quot;: &quot;Male&quot;,
+    &quot;name&quot;: &quot;Gary Chalmers&quot;,
+    &quot;occupation&quot;: &quot;Superintendent of Springfield Elementary School&quot;,
+    &quot;portrait_path&quot;: &quot;/character/19.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;SKINNERRRRRR!&quot;,
+      &quot;Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?&quot;
+    ],
+    &quot;status&quot;: &quot;Alive&quot;
+  },
+  {
+    &quot;id&quot;: 20,
+    &quot;age&quot;: null,
+    &quot;birthdate&quot;: null,
+    &quot;gender&quot;: &quot;Female&quot;,
+    &quot;name&quot;: &quot;Edna Krabappel&quot;,
+    &quot;occupation&quot;: &quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,
+    &quot;portrait_path&quot;: &quot;/character/20.webp&quot;,
+    &quot;phrases&quot;: [
+      &quot;Ha!&quot;,
+      &quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,
+      &quot;Do what I mean, not what I say.&quot;,
+      &quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,
+      &quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;
+    ],
+    &quot;status&quot;: &quot;Deceased&quot;
+  }
+]
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.32">
+      <div class="step-ref failed">32</div>
+      
+      <div class="step-cell failed">
+        <span>*</span>&nbsp;<span>match response.count != &#39;#number&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell failed">52</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.32">18:15:29.218 classpath:features/mission_Stage1/mission_Stage1.feature:32
+* match response.count != &#39;#number&#39;
+match failed: NOT_EQUALS
+  $ | is equal (NUMBER:STRING)
+  1182
+  &#39;#number&#39;
+
+classpath:features/mission_Stage1/mission_Stage1.feature:32
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[4:34]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[4:34]</span>
+                <span class="scenario-name">Validar que el id #1 es el de Homer Simpsons</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>89</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[4:34]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[4:34]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.35">
+      <div class="step-ref passed">35</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/1&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.36">
+      <div class="step-ref passed">36</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">86</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.36">18:15:29.252 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/1
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.334 response time in milliseconds: 68
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Fri, 23 Jan 2026 01:35:38 GMT
+1 &lt; x-xss-protection: 0
+1 &lt; Apigw-Requestid: XnV_-jsACYcEPwg=
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 4596032a18be88eca98d1fc12c500fb2.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: 00Iu3QqLOOpRiK9A7eAX5kP480NlKYiXMKWxHNzH_ry1hje09GCJ2w==
+1 &lt; Age: 509989
+{&quot;id&quot;:1,&quot;age&quot;:39,&quot;birthdate&quot;:&quot;1956-05-12&quot;,&quot;description&quot;:&quot;Homer Jay Simpson (born May 12, 1956) is a man from Springfield and the protagonist of the animated television series The Simpsons. He is a crude, ignorant, and slobbish individual, although he is fundamentally a good person and shows great caring and loyalty to his family, friends and on occasion, to those he barely knows or those he considers his enemies.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Homer Simpson&quot;,&quot;occupation&quot;:&quot;Safety Inspector&quot;,&quot;phrases&quot;:[&quot;Doh!&quot;,&quot;Why you little...!&quot;,&quot;Woo-hoo!&quot;,&quot;Mmm... (food)... *drooling*&quot;,&quot;Stupid Flanders!&quot;,&quot;Shut up Flanders!&quot;,&quot;AAAAGHH!&quot;,&quot;Lisa, knock off that racket!&quot;,&quot;Uh oh, the boss.&quot;,&quot;Lets all go out for frosty chocolate milkshakes!&quot;,&quot;Whatever, Ill be at Moes.&quot;,&quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,&quot;Better them than me.&quot;,&quot;Better them than me... Oh wait, that was me.&quot;,&quot;Marge, my face hurts again!&quot;],&quot;portrait_path&quot;:&quot;/character/1.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.37">
+      <div class="step-ref passed">37</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.38">
+      <div class="step-ref passed">38</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.name</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.38">18:15:29.337 [print] Homer Simpson 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[5:40]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[5:40]</span>
+                <span class="scenario-name">Validar que el id #2 es el de Marge</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>75</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[5:40]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[5:40]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.41">
+      <div class="step-ref passed">41</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/2&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.42">
+      <div class="step-ref passed">42</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">73</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.42">18:15:29.351 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/2
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.420 response time in milliseconds: 54
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Fri, 23 Jan 2026 01:41:50 GMT
+1 &lt; referrer-policy: no-referrer
+1 &lt; Apigw-Requestid: XnW60ikmiYcEMrA=
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; x-xss-protection: 0
+1 &lt; access-control-allow-origin: *
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; X-Download-Options: noopen
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 b72fb914c00bad32e86c9031f1d415c6.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: zsIb80mUp-KVoj8SYM4HAyU91jJHfcd68Pr7n7GvtgLiF34XjOeLnQ==
+1 &lt; Age: 509617
+{&quot;id&quot;:2,&quot;age&quot;:39,&quot;birthdate&quot;:null,&quot;description&quot;:&quot;Marjorie Jacqueline \&quot;Marge\&quot; Simpson (née Bouvier) (Born March 19) is the homemaker and matriarch of the Simpson family. She is also one of the five main characters in The Simpsons TV series. She and her husband Homer have three children: Bart, Lisa, and Maggie. Marge is the moralistic force in her family and often provides a raspy and grounding voice in the midst of her family&#39;s antics by trying to maintain order in the Simpson household. Aside from her duties at home, Marge has flirted briefly with a number of careers ranging from a police officer to an anti-violence activist.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Marge Simpson&quot;,&quot;occupation&quot;:&quot;Unemployed&quot;,&quot;phrases&quot;:[&quot;Hrmmm...&quot;,&quot;Now its Marges time to shine!&quot;,&quot;Oh!&quot;,&quot;Oh, Homie!&quot;,&quot;Its true. Women arent very good drivers.&quot;],&quot;portrait_path&quot;:&quot;/character/2.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref passed">43</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.44">
+      <div class="step-ref passed">44</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.name</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.44">18:15:29.423 [print] Marge Simpson 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[6:46]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[6:46]</span>
+                <span class="scenario-name">Validar que el id #3 es el de Bart</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>62</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[6:46]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[6:46]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.47">
+      <div class="step-ref passed">47</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/3&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.48">
+      <div class="step-ref passed">48</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">60</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.48">18:15:29.435 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/3
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.491 response time in milliseconds: 55
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Fri, 23 Jan 2026 01:42:22 GMT
+1 &lt; x-xss-protection: 0
+1 &lt; Apigw-Requestid: XnW_wixyCYcEJdg=
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; access-control-allow-origin: *
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; x-content-type-options: nosniff
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 ac00588cf3d3962c3e231862028e6a48.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: BBVmL5DdLFS91rruz1lKQ8A4JGi8NkMwDM-F-uYqayZqChyIrgfNnw==
+1 &lt; Age: 509585
+{&quot;id&quot;:3,&quot;age&quot;:10,&quot;birthdate&quot;:&quot;1980-02-23&quot;,&quot;description&quot;:&quot;Bartholomew JoJo \&quot;Bart\&quot; Simpson (February 23, 1979) is the mischievous, rebellious, misunderstood, disruptive and \&quot;potentially dangerous\&quot; oldest child of the Simpson family in The Simpsons. He is the only son of Homer and Marge Simpson, and the older brother of Lisa and Maggie. He also has been nicknamed \&quot;Cosmo\&quot;, after discovering a comet in \&quot;Bart&#39;s Comet\&quot;. Bart has also been on the cover on numerous comics, such as \&quot;Critical Hit\&quot;, \&quot;Simpsons Treasure Trove #11\&quot;, and \&quot;Winter Wingding\&quot;. Bart also has a 100-issue comic series entitled the Simpson Comics Presents Bart Simpson. Bart is loosely based off of Matt Groening (who&#39;s the creator of The Simpsons) and his older brother, Mark Groening.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Bart Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School&quot;,&quot;phrases&quot;:[&quot;¡Ay Caramba!&quot;,&quot;Eat my shorts!&quot;,&quot;I didnt do it!&quot;,&quot;Dont have a cow, man.&quot;,&quot;I’m Bart Simpson, who the hell are you?&quot;,&quot;Aah! Sideshow Bob!&quot;,&quot;Nobody better lay a finger on my Butterfinger!&quot;,&quot;I didnt think it was physically possible, but this both sucks and blows.&quot;],&quot;portrait_path&quot;:&quot;/character/3.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.49">
+      <div class="step-ref passed">49</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.50">
+      <div class="step-ref passed">50</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.name</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.50">18:15:29.494 [print] Bart Simpson 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[7:52]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[7:52]</span>
+                <span class="scenario-name">Validar que el id #4 es el de Lisa</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>90</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[7:52]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[7:52]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.53">
+      <div class="step-ref passed">53</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/4&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.54">
+      <div class="step-ref passed">54</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">89</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.54">18:15:29.511 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/4
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.596 response time in milliseconds: 85
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Sun, 25 Jan 2026 19:26:56 GMT
+1 &lt; x-content-type-options: nosniff
+1 &lt; Apigw-Requestid: XwY0Lg5siYcEPeA=
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; access-control-allow-origin: *
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-xss-protection: 0
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 396ad72abc486aec8cf5e4d604a3af64.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: dthby3b1Cq9WsC-9e-T7uhSZKN9-nUqiVCSN-ChtodpZP0ivsWW_yQ==
+1 &lt; Age: 272912
+{&quot;id&quot;:4,&quot;age&quot;:8,&quot;birthdate&quot;:&quot;1982-05-09&quot;,&quot;description&quot;:&quot;Lisa Marie Simpson is the elder daughter and middle child of the Simpson family and one of the two tritagonists (along with Marge,) of The Simpsons. She was named after a train called Lil&#39; Lisa on her parents&#39; 1st anniversary. In \&quot;Homer and Lisa Exchange Cross Words\&quot;, she called herself Lisa Bouvier after estranging herself from her father after he bet against her in a crossword tournament.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Lisa Simpson&quot;,&quot;occupation&quot;:&quot;Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA&quot;,&quot;phrases&quot;:[&quot;Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.&quot;,&quot;Bart!&quot;,&quot;If anyone wants me, Ill be in my room.&quot;,&quot;Quit it, Bart!&quot;,&quot;BAAAAART!!&quot;,&quot;Mommy.&quot;,&quot;David Hasselhoff.&quot;,&quot;Homer.&quot;,&quot;Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.&quot;,&quot;Shut up, Meg.&quot;,&quot;The truth must be told.&quot;,&quot;I hope these are recyclable.&quot;,&quot;Yeah, Bart!&quot;],&quot;portrait_path&quot;:&quot;/character/4.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.55">
+      <div class="step-ref passed">55</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.56">
+      <div class="step-ref passed">56</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.name</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.56">18:15:29.598 [print] Lisa Simpson 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[8:58]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[8:58]</span>
+                <span class="scenario-name">Validar que el id #5 es el de Maggie</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>63</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[8:58]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[8:58]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.59">
+      <div class="step-ref passed">59</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/5&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.60">
+      <div class="step-ref passed">60</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">61</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.60">18:15:29.608 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/5
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.666 response time in milliseconds: 57
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Sun, 25 Jan 2026 20:22:26 GMT
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Apigw-Requestid: Xwg7og8ECYcEJlA=
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; x-xss-protection: 0
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; x-content-type-options: nosniff
+1 &lt; X-Download-Options: noopen
+1 &lt; access-control-allow-origin: *
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-dns-prefetch-control: off
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 b07f0dcffc61308c559ff36e8b368ed8.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: vjegBD-NnRyX4qF5-I93qsSjsp--lKVZfSeufrRccKP9Kg4aW9eaEA==
+1 &lt; Age: 269582
+{&quot;id&quot;:5,&quot;age&quot;:1,&quot;birthdate&quot;:&quot;1990-11-07&quot;,&quot;description&quot;:&quot;Margaret Lenny \&quot;Maggie\&quot; Simpson is the one-year-old daughter and youngest child of Marge and Homer Simpson, the baby sister to Bart and Lisa Simpson and one of the five main characters of The Simpsons. She is often seen sucking on her pacifier, and when she walks, she usually trips over her clothing and falls on her face. Because she rarely ever talks, Maggie is the least seen and heard in the Simpson family. Maggie is very young, at the infant age of only 1.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Maggie Simpson&quot;,&quot;occupation&quot;:&quot;Unknown&quot;,&quot;phrases&quot;:[&quot;*suck-suck*&quot;,&quot;Good night.&quot;,&quot;Daddy.&quot;],&quot;portrait_path&quot;:&quot;/character/5.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.61">
+      <div class="step-ref passed">61</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref passed">62</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.name</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.62">18:15:29.668 [print] Maggie Simpson 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[9:64]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[9:64]</span>
+                <span class="scenario-name">Validar que el status del id #20 sea &quot;Deceased&quot;</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>66</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[9:64]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[9:64]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.65">
+      <div class="step-ref passed">65</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/20&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.66">
+      <div class="step-ref passed">66</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">55</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.66">18:15:29.680 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/20
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.732 response time in milliseconds: 51
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Sun, 25 Jan 2026 20:24:31 GMT
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Apigw-Requestid: XwhP1h9CiYcEJ2w=
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; x-content-type-options: nosniff
+1 &lt; X-Download-Options: noopen
+1 &lt; x-xss-protection: 0
+1 &lt; access-control-allow-origin: *
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 bf606d5e4cbe98752ce9bd89d430913c.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: eyM62drCoi25gAiNvkUHwArbktUJ81dnEGCa--HP-J2mDg2Cq33SiQ==
+1 &lt; Age: 269457
+{&quot;id&quot;:20,&quot;age&quot;:null,&quot;birthdate&quot;:null,&quot;description&quot;:&quot;Edna Krabappel was a recurring character and a fourth grade teacher at Springfield Elementary School up until her unspecified death in 2013.&quot;,&quot;first_appearance_ep_id&quot;:2,&quot;first_appearance_sh_id&quot;:null,&quot;gender&quot;:&quot;Female&quot;,&quot;name&quot;:&quot;Edna Krabappel&quot;,&quot;occupation&quot;:&quot;Fourth grade teacher at Springfield Elementary School (formerly)&quot;,&quot;phrases&quot;:[&quot;Ha!&quot;,&quot;These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.&quot;,&quot;Do what I mean, not what I say.&quot;,&quot;No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.&quot;,&quot;Remember: if you can teach one kid one thing, then today will be a success...&quot;],&quot;portrait_path&quot;:&quot;/character/20.webp&quot;,&quot;status&quot;:&quot;Deceased&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:2,&quot;airdate&quot;:&quot;&quot;,&quot;description&quot;:&quot;\&quot;Bart the Genius\&quot; is the second episode of Season 1.&quot;,&quot;episode_number&quot;:2,&quot;image_path&quot;:&quot;/episode/2.webp&quot;,&quot;name&quot;:&quot;Bart the Genius&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;To get back at class nerd/teacher&#39;s pet, Martin Prince, for ratting him out to Principal Skinner for vandalism on school property, Bart switches his own intelligence test with Martin&#39;s. During a parent/principal conference about the defaced wall, the school counselor, Dr. Pryor, announces that Bart is a genius and only acts out because public school isn&#39;t stimulating enough, so Bart is sent to a school for genius kids — and finds out just how painfully below average he is.&quot;},&quot;first_appearance_sh&quot;:null}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.67">
+      <div class="step-ref passed">67</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.68">
+      <div class="step-ref passed">68</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.status == &#39;Deceased&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">10</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.68">18:15:29.744 [print] true 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[10:70]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[10:70]</span>
+                <span class="scenario-name">Validar formato de fecha de nacimiento sea &quot;yyyy-mm-dd&quot;</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>63</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[10:70]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[10:70]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.71">
+      <div class="step-ref passed">71</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/1&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.72">
+      <div class="step-ref passed">72</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">61</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.72">18:15:29.753 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/1
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:29.811 response time in milliseconds: 45
+1 &lt; 200
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Date: Fri, 23 Jan 2026 01:35:38 GMT
+1 &lt; x-xss-protection: 0
+1 &lt; Apigw-Requestid: XnV_-jsACYcEPwg=
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; referrer-policy: no-referrer
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-content-type-options: nosniff
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Vary: accept-encoding
+1 &lt; X-Cache: Hit from cloudfront
+1 &lt; Via: 1.1 680401b121d0c08caced516f6c426ee4.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: jbMj9Meb4S9i5up_YE-5TD4o6zo04zqGdAtbikeJQSaGbsxXAO49hg==
+1 &lt; Age: 509990
+{&quot;id&quot;:1,&quot;age&quot;:39,&quot;birthdate&quot;:&quot;1956-05-12&quot;,&quot;description&quot;:&quot;Homer Jay Simpson (born May 12, 1956) is a man from Springfield and the protagonist of the animated television series The Simpsons. He is a crude, ignorant, and slobbish individual, although he is fundamentally a good person and shows great caring and loyalty to his family, friends and on occasion, to those he barely knows or those he considers his enemies.&quot;,&quot;first_appearance_ep_id&quot;:1,&quot;first_appearance_sh_id&quot;:1,&quot;gender&quot;:&quot;Male&quot;,&quot;name&quot;:&quot;Homer Simpson&quot;,&quot;occupation&quot;:&quot;Safety Inspector&quot;,&quot;phrases&quot;:[&quot;Doh!&quot;,&quot;Why you little...!&quot;,&quot;Woo-hoo!&quot;,&quot;Mmm... (food)... *drooling*&quot;,&quot;Stupid Flanders!&quot;,&quot;Shut up Flanders!&quot;,&quot;AAAAGHH!&quot;,&quot;Lisa, knock off that racket!&quot;,&quot;Uh oh, the boss.&quot;,&quot;Lets all go out for frosty chocolate milkshakes!&quot;,&quot;Whatever, Ill be at Moes.&quot;,&quot;I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!&quot;,&quot;Better them than me.&quot;,&quot;Better them than me... Oh wait, that was me.&quot;,&quot;Marge, my face hurts again!&quot;],&quot;portrait_path&quot;:&quot;/character/1.webp&quot;,&quot;status&quot;:&quot;Alive&quot;,&quot;first_appearance_ep&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1989-12-17&quot;,&quot;description&quot;:&quot;\&quot;Simpsons Roasting on an Open Fire\&quot; (also known as \&quot;The Simpsons Christmas Special\&quot;) is the first episode of Season 1 of The Simpsons, as well as the series premiere/pilot episode of the series. It is the show&#39;s only episode to be aired in the 1980s. (Minus the original shorts.)&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/episode/1.webp&quot;,&quot;name&quot;:&quot;Simpsons Roasting on an Open Fire&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;When Mr. Burns announces that none of the workers will be getting Christmas bonuses and Marge reveals that she spent the extra Christmas gift money on getting Bart&#39;s \&quot;Mother\&quot; tattoo removed, Homer keeps his lack of funds for the holidays a secret and gets a job as a mall Santa.&quot;},&quot;first_appearance_sh&quot;:{&quot;id&quot;:1,&quot;airdate&quot;:&quot;1987-04-19&quot;,&quot;description&quot;:&quot;Good Night is the first Simpsons short and the first televised appearance of the Simpson family. It originally aired on The Tracey Ullman Show on April 19, 1987. This short was also used before the couch gag in the episode \&quot;Looking for Mr. Goodbart\&quot; to celebrate three decades of the Simpsons&#39; televised debut, but only showed the scene with Marge singing \&quot;Rock-a-bye baby\&quot; to Maggie.&quot;,&quot;episode_number&quot;:1,&quot;image_path&quot;:&quot;/short/1.webp&quot;,&quot;name&quot;:&quot;Good Night&quot;,&quot;season&quot;:1,&quot;synopsis&quot;:&quot;Marge and Homer Simpson, a married couple, say goodnight to their three kids, Bart, Lisa, and Maggie Simpson but all does not go to plan. Bart philosophically contemplates (first time and last) the wonders of the mind, Lisa hears Marge say \&quot;don&#39;t let the bed bugs bite\&quot; and fears that her bed bugs will eat her, and Maggie is traumatized by the lyrics of \&quot;rock-a-bye-baby\&quot;.&quot;}}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.73">
+      <div class="step-ref passed">73</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.74">
+      <div class="step-ref passed">74</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.birthdate</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.74">18:15:29.814 [print] 1956-05-12 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[11:76]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[11:76]</span>
+                <span class="scenario-name">Validar que el id #10000 es invalido</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>474</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[11:76]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[11:76]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.3">
+      <div class="step-ref bg-step">3</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url &#39;https://thesimpsonsapi.com/api/&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.77">
+      <div class="step-ref passed">77</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;characters/10000&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref passed">78</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">472</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.78">18:15:29.826 request:
+1 &gt; GET https://thesimpsonsapi.com/api/characters/10000
+1 &gt; Host: thesimpsonsapi.com
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/20.0.2.1)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:15:30.295 response time in milliseconds: 468
+1 &lt; 404
+1 &lt; Content-Type: application/json
+1 &lt; Content-Length: 70
+1 &lt; Connection: keep-alive
+1 &lt; Date: Wed, 28 Jan 2026 23:15:28 GMT
+1 &lt; Apigw-Requestid: X6zGniv3iYcEMKA=
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-dns-prefetch-control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; x-xss-protection: 0
+1 &lt; access-control-allow-origin: *
+1 &lt; referrer-policy: no-referrer
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; X-Cache: Error from cloudfront
+1 &lt; Via: 1.1 737d923d6f9eed7679ab2bbfa62466ce.cloudfront.net (CloudFront)
+1 &lt; X-Amz-Cf-Pop: BOG51-P2
+1 &lt; Alt-Svc: h3=&quot;:443&quot;; ma=86400
+1 &lt; X-Amz-Cf-Id: SWtMYMPZpMMDzlx1YmXOd_NPspLokoz4Bglc-IJWJ_47OBjW9K8_wA==
+{&quot;message&quot;:&quot;Character not found&quot;,&quot;error&quot;:&quot;Not Found&quot;,&quot;statusCode&quot;:404}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.79">
+      <div class="step-ref passed">79</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 404</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.80">
+      <div class="step-ref passed">80</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.80">18:15:30.297 [print] {
+  &quot;message&quot;: &quot;Character not found&quot;,
+  &quot;error&quot;: &quot;Not Found&quot;,
+  &quot;statusCode&quot;: 404
+}
+ 
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.81">
+      <div class="step-ref passed">81</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>print response.message == &#39;Character not found&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.81">18:15:30.297 [print] true 
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

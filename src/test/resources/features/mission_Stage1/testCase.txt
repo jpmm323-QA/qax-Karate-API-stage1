@@ -1,0 +1,76 @@
+Feature: Automatización de los servicios de la misión Stage 1
+
+  Scenario:Consultar el servicio de personajes sin parametro en "Page"
+  Given: el usuario desea consultar la lista de personajes sin ningún parametro
+  When: el usuario consulta el servicio "characters"
+  Then: el servicio mostrará el estado 200
+  and: el listado de personajes
+
+  Scenario:Validar que el listado contiene las claves del contrato base
+    Given: el usuario desea validar que el contrato base contiene las claves
+    When: el usuario consulta el servicio "characters"
+    Then: el servicio mostrará el estado 200
+    and: en el resultado se puede observar las claves: count, next, prev, pages, results
+
+  Scenario:Validar que las claves coincidan con el tipo de dato esperado
+     Given: el usuario desea validar los tipos de datos de las claves
+     When: el usuario consulta el servicio "characters"
+     Then: el servicio mostrará el estado 200
+     and: pages debe ser entero
+     and: results debe ser un arreglo
+     and: next debe ser string o null
+     and: prev debe ser string o null
+
+  Scenario:Validar que el id #1 es el de Homer Simpsons
+       Given: el usuario desea verificar que el id#1 es el de Homer Simpsons
+       When: el usuario consulta el servicio "characters/1"
+       Then: el servicio mostrará el estado 200
+       And: mostrará la información del personaje solicitado
+
+  Scenario:Validar que el id #2 es el de Marge
+         Given: el usuario desea verificar que el id#1 es el de Marge
+         When: el usuario consulta el servicio "characters/2"
+         Then: el servicio mostrará el estado 200
+         And: mostrará la información del personaje solicitado
+
+  Scenario:Validar que el id #3 es el de Bart
+           Given: el usuario desea verificar que el id#1 es el de Bart
+           When: el usuario consulta el servicio "characters/3"
+           Then: el servicio mostrará el estado 200
+           And: mostrará la información del personaje solicitado
+
+  Scenario:Validar que el id #4 es el de Lisa
+             Given: el usuario desea verificar que el id#1 es el de Lisa
+             When: el usuario consulta el servicio "characters/4"
+             Then: el servicio mostrará el estado 200
+             And: mostrará la información del personaje solicitado
+
+  Scenario:Validar que el id #5 es el de Maggie
+               Given: el usuario desea verificar que el id#1 es el de Maggie
+               When: el usuario consulta el servicio "characters/5"
+               Then: el servicio mostrará el estado 200
+               And: mostrará la información del personaje solicitado
+
+  Scenario:Validar que el status del id #20 sea "Deceased"
+                 Given: el usuario desea verificar si el personaje se encuentra muerto
+                 When: el usuario consulta el servicio "characters/20"
+                 Then: el servicio mostrará el estado 200
+                 And: mostrará la información del personaje solicitado
+                 And: mostrará el status "Deceased"
+
+
+  Scenario: Validar formato de fecha de nacimiento
+                 Given: el usuario desea verificar formato de la fecha de nacimiento sea el correcto "yyyy-mm-dd"
+                 When: el usuario consulta el servicio "characters/1"
+                 Then: el servicio mostrará el estado 200
+                 And: mostrará el personaje con id #1
+                 And: se podrá verificar que el formato sea el correcto
+
+  Scenario:Validar que el id #10000 es invalido
+         Given: el usuario desea verificar que el id#10000
+         When: el usuario consulta el servicio "characters/10000"
+         Then: el servicio mostrará el estado 404
+         And: mostrará el message "Character not found"
+
+
+

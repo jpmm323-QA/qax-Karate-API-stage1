@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[1:5]","start":1769642127898,"end":1769642128944,"title":"features\/mission_Stage1\/mission_Stage1[1:5] 18:15:27.898-18:15:28.944 Consultar el servicio de personajes sin parametro en \"Page\""},{"id":2,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[2:11]","start":1769642128968,"end":1769642129059,"title":"features\/mission_Stage1\/mission_Stage1[2:11] 18:15:28.968-18:15:29.059 Validar que el listado contiene las claves del contrato base"},{"id":3,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[3:22]","start":1769642129076,"end":1769642129217,"title":"features\/mission_Stage1\/mission_Stage1[3:22] 18:15:29.076-18:15:29.217 Validar que las claves coincidan con el tipo de dato esperado","className":"failed"},{"id":4,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[4:34]","start":1769642129248,"end":1769642129337,"title":"features\/mission_Stage1\/mission_Stage1[4:34] 18:15:29.248-18:15:29.337 Validar que el id #1 es el de Homer Simpsons"},{"id":5,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[5:40]","start":1769642129348,"end":1769642129422,"title":"features\/mission_Stage1\/mission_Stage1[5:40] 18:15:29.348-18:15:29.422 Validar que el id #2 es el de Marge"},{"id":6,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[6:46]","start":1769642129433,"end":1769642129494,"title":"features\/mission_Stage1\/mission_Stage1[6:46] 18:15:29.433-18:15:29.494 Validar que el id #3 es el de Bart"},{"id":7,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[7:52]","start":1769642129508,"end":1769642129597,"title":"features\/mission_Stage1\/mission_Stage1[7:52] 18:15:29.508-18:15:29.597 Validar que el id #4 es el de Lisa"},{"id":8,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[8:58]","start":1769642129606,"end":1769642129667,"title":"features\/mission_Stage1\/mission_Stage1[8:58] 18:15:29.606-18:15:29.667 Validar que el id #5 es el de Maggie"},{"id":9,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[9:64]","start":1769642129677,"end":1769642129743,"title":"features\/mission_Stage1\/mission_Stage1[9:64] 18:15:29.677-18:15:29.743 Validar que el status del id #20 sea \"Deceased\""},{"id":10,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[10:70]","start":1769642129751,"end":1769642129813,"title":"features\/mission_Stage1\/mission_Stage1[10:70] 18:15:29.751-18:15:29.813 Validar formato de fecha de nacimiento sea \"yyyy-mm-dd\""},{"id":11,"group":1,"content":"features\/mission_Stage1\/mission_Stage1[11:76]","start":1769642129823,"end":1769642130296,"title":"features\/mission_Stage1\/mission_Stage1[11:76] 18:15:29.823-18:15:30.296 Validar que el id #10000 es invalido"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

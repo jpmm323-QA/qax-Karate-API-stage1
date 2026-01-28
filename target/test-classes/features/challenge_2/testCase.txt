@@ -1,0 +1,17 @@
+Feature: Automatización de los servicios del challenge 2
+
+  Scenario:Consultar el servicio de
+  Given el usuario desea consultar el estado del servicio
+  When el usuario consulta el servicio
+    Then el servicio mostrará el estado 200
+
+
+  Scenario:Creación de usuario
+    Given el usuario desea crear un perfil en el sistema
+    When el usuario envia las credenciales obligatorias
+      Then el servicio mostrará el estado 201
+
+  Scenario:Inicio de sesión exitoso
+  Given el usuario desea iniciar sesion en el sistema
+  When el usuario envia las credenciales correctas
+  Then el servicio mostrará el estado 200
